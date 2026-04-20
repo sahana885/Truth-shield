@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="TruthShield AI Model — CNN explanation, audio detection, and model accuracy reports.">
+    <title>AI Model — TruthShield</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">TS</div>TruthShield
+            </a>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="nav-toggle-label"><span></span><span></span><span></span></label>
+            <nav class="nav">
+                <a href="index.html">Home</a><a href="about.html">About</a><a href="how-it-works.html">How It
+                    Works</a><a href="verify.html">Verify</a>
+                <div class="dropdown"><span class="dropdown-label">Resources</span>
+                    <div class="dropdown-menu"><a href="repository.html">Repository</a><a
+                            href="alerts.html">Alerts</a><a href="news.html">News</a><a
+                            href="research.html">Research</a><a href="case-studies.html">Case Studies</a></div>
+                </div>
+                <div class="dropdown"><span class="dropdown-label">Platform</span>
+                    <div class="dropdown-menu"><a href="gov-dashboard.html">Gov Dashboard</a><a
+                            href="analytics.html">Analytics</a><a href="blockchain.html">Blockchain</a><a
+                            href="ai-model.html" class="active">AI Model</a><a href="admin.html">Admin</a></div>
+                </div>
+                <a href="contact.html">Contact</a><a href="faq.html">FAQ</a>
+            </nav>
+            <div class="header-auth" id="header-auth"><a href="login.html" class="btn btn-login">Login</a><a href="register.html"
+                    class="btn btn-register">Register</a></div>
+        </div>
+    </header>
+
+    <section class="page-banner">
+        <h1>AI Detection Model</h1>
+        <p>Understanding the deep learning technology behind TruthShield</p>
+        <div class="breadcrumb"><a href="index.html">Home</a><span>/</span>AI Model</div>
+    </section>
+    <section class="section">
+        <div class="container">
+            <div class="overview-grid">
+                <div class="overview-text">
+                    <h2>Convolutional Neural Network (CNN)</h2>
+                    <p>TruthShield uses a multi-layered CNN architecture specifically trained on millions of deepfake
+                        and authentic media samples. The model analyzes spatial features in video frames to detect
+                        pixel-level artifacts that are invisible to the human eye.</p>
+                    <p><strong>Key capabilities:</strong></p>
+                    <ul style="list-style:disc; padding-left:24px; color:var(--text-light);">
+                        <li style="margin-bottom:8px;">Face-swap detection through facial landmark analysis</li>
+                        <li style="margin-bottom:8px;">GAN artifact identification in synthetic imagery</li>
+                        <li style="margin-bottom:8px;">Lip-sync inconsistency detection in manipulated videos</li>
+                        <li style="margin-bottom:8px;">Compression artifact analysis for re-encoded media</li>
+                    </ul>
+                </div>
+                <div class="overview-image">🧠</div>
+            </div>
+        </div>
+    </section>
+    <section class="section" style="background:var(--bg);">
+        <div class="container">
+            <div class="overview-grid">
+                <div class="overview-image">🎙️</div>
+                <div class="overview-text">
+                    <h2>Audio Deepfake Detection</h2>
+                    <p>Our audio analysis pipeline converts voice recordings into Mel spectrograms and analyzes them
+                        using a dedicated RNN-based model. This detects cloned voices, text-to-speech synthesis, and
+                        spliced audio segments.</p>
+                    <p><strong>Detection methods:</strong></p>
+                    <ul style="list-style:disc; padding-left:24px; color:var(--text-light);">
+                        <li style="margin-bottom:8px;">Mel-frequency cepstral coefficient (MFCC) analysis</li>
+                        <li style="margin-bottom:8px;">Voice biometric matching against known speakers</li>
+                        <li style="margin-bottom:8px;">Prosody and intonation consistency checking</li>
+                        <li style="margin-bottom:8px;">Background noise pattern analysis</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Model Accuracy Report</h2>
+            <p class="section-subtitle">Performance metrics from the latest model evaluation cycle</p>
+            <div class="grid-4">
+                <div class="card" style="text-align:center;">
+                    <div class="card-icon card-icon-green" style="margin:0 auto 14px;">✅</div>
+                    <h3 style="font-size:2rem; margin-bottom:4px; color:var(--accent);">99.7%</h3>
+                    <p>Overall Accuracy</p>
+                </div>
+                <div class="card" style="text-align:center;">
+                    <div class="card-icon card-icon-blue" style="margin:0 auto 14px;">🎯</div>
+                    <h3 style="font-size:2rem; margin-bottom:4px; color:var(--secondary);">99.2%</h3>
+                    <p>Precision</p>
+                </div>
+                <div class="card" style="text-align:center;">
+                    <div class="card-icon card-icon-purple" style="margin:0 auto 14px;">📈</div>
+                    <h3 style="font-size:2rem; margin-bottom:4px; color:#7C3AED;">98.8%</h3>
+                    <p>Recall</p>
+                </div>
+                <div class="card" style="text-align:center;">
+                    <div class="card-icon card-icon-yellow" style="margin:0 auto 14px;">⚡</div>
+                    <h3 style="font-size:2rem; margin-bottom:4px; color:#D97706;">99.0%</h3>
+                    <p>F1-Score</p>
+                </div>
+            </div>
+
+            <div class="grid-2" style="margin-top:40px;">
+                <div class="card">
+                    <h3>Video Detection Performance</h3>
+                    <div style="margin-top:16px;">
+                        <div style="display:flex; justify-content:space-between; margin-bottom:10px; font-size:.9rem;">
+                            <span>Face-swap Detection</span><span
+                                style="font-weight:700; color:var(--accent);">99.8%</span>
+                        </div>
+                        <div
+                            style="background:var(--bg); border-radius:20px; height:8px; overflow:hidden; margin-bottom:14px;">
+                            <div style="background:var(--accent); width:99.8%; height:100%; border-radius:20px;"></div>
+                        </div>
+                        <div style="display:flex; justify-content:space-between; margin-bottom:10px; font-size:.9rem;">
+                            <span>Lip-sync Analysis</span><span
+                                style="font-weight:700; color:var(--accent);">98.5%</span>
+                        </div>
+                        <div
+                            style="background:var(--bg); border-radius:20px; height:8px; overflow:hidden; margin-bottom:14px;">
+                            <div style="background:var(--accent); width:98.5%; height:100%; border-radius:20px;"></div>
+                        </div>
+                        <div style="display:flex; justify-content:space-between; margin-bottom:10px; font-size:.9rem;">
+                            <span>GAN Artifact Detection</span><span
+                                style="font-weight:700; color:var(--secondary);">97.2%</span>
+                        </div>
+                        <div style="background:var(--bg); border-radius:20px; height:8px; overflow:hidden;">
+                            <div style="background:var(--secondary); width:97.2%; height:100%; border-radius:20px;">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Audio Detection Performance</h3>
+                    <div style="margin-top:16px;">
+                        <div style="display:flex; justify-content:space-between; margin-bottom:10px; font-size:.9rem;">
+                            <span>Voice Cloning Detection</span><span
+                                style="font-weight:700; color:var(--accent);">99.4%</span>
+                        </div>
+                        <div
+                            style="background:var(--bg); border-radius:20px; height:8px; overflow:hidden; margin-bottom:14px;">
+                            <div style="background:var(--accent); width:99.4%; height:100%; border-radius:20px;"></div>
+                        </div>
+                        <div style="display:flex; justify-content:space-between; margin-bottom:10px; font-size:.9rem;">
+                            <span>TTS Synthesis Detection</span><span
+                                style="font-weight:700; color:var(--accent);">98.9%</span>
+                        </div>
+                        <div
+                            style="background:var(--bg); border-radius:20px; height:8px; overflow:hidden; margin-bottom:14px;">
+                            <div style="background:var(--accent); width:98.9%; height:100%; border-radius:20px;"></div>
+                        </div>
+                        <div style="display:flex; justify-content:space-between; margin-bottom:10px; font-size:.9rem;">
+                            <span>Audio Splicing Detection</span><span
+                                style="font-weight:700; color:var(--secondary);">96.7%</span>
+                        </div>
+                        <div style="background:var(--bg); border-radius:20px; height:8px; overflow:hidden;">
+                            <div style="background:var(--secondary); width:96.7%; height:100%; border-radius:20px;">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="logo" style="margin-bottom:8px;">
+                        <div class="logo-icon">TS</div>TruthShield
+                    </div>
+                    <p>An AI-powered deepfake detection initiative by the Government of India.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4><a href="about.html">About Us</a><a href="how-it-works.html">How It Works</a><a
+                        href="verify.html">Verify Media</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Platform</h4><a href="gov-dashboard.html">Gov Dashboard</a><a
+                        href="analytics.html">Analytics</a><a href="blockchain.html">Blockchain</a><a
+                        href="ai-model.html">AI Model</a><a href="admin.html">Admin Panel</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4><a href="terms.html">Terms &amp; Conditions</a><a href="privacy.html">Privacy
+                        Policy</a><a href="report.html">Report Fake</a><a href="research.html">Research</a>
+                </div>
+            </div>
+            <div class="footer-bottom">&copy; 2026 TruthShield — Government of India. All rights reserved.</div>
+        </div>
+    </footer>
+  <style>
+    .user-greeting {
+      color: #fff;
+      font-size: .9rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      background: rgba(16,185,129,.2);
+      border-radius: 20px;
+      border: 1px solid rgba(16,185,129,.3);
+    }
+  </style>
+ 
+</body>
+
+</html>

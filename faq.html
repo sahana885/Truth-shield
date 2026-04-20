@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TruthShield FAQ — answers to common questions about deepfake detection.">
+    <title>FAQ — TruthShield</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">TS</div>TruthShield
+            </a>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="nav-toggle-label"><span></span><span></span><span></span></label>
+            <nav class="nav">
+                <a href="index.html">Home</a><a href="about.html">About</a><a href="how-it-works.html">How It
+                    Works</a><a href="verify.html">Verify</a>
+                <div class="dropdown"><span class="dropdown-label">Resources</span>
+                    <div class="dropdown-menu"><a href="repository.html">Repository</a><a
+                            href="alerts.html">Alerts</a><a href="news.html">News</a><a
+                            href="research.html">Research</a><a href="case-studies.html">Case Studies</a></div>
+                </div>
+                <div class="dropdown"><span class="dropdown-label">Platform</span>
+                    <div class="dropdown-menu"><a href="gov-dashboard.html">Gov Dashboard</a><a
+                            href="analytics.html">Analytics</a><a href="blockchain.html">Blockchain</a><a
+                            href="ai-model.html">AI Model</a><a href="admin.html">Admin</a></div>
+                </div>
+                <a href="contact.html">Contact</a><a href="faq.html" class="active">FAQ</a>
+            </nav>
+            <div class="header-auth" id="header-auth"><a href="login.html" class="btn btn-login">Login</a><a href="register.html"
+                    class="btn btn-register">Register</a></div>
+        </div>
+    </header>
+    <section class="page-banner">
+        <h1>Frequently Asked Questions</h1>
+        <p>Find answers to common questions about TruthShield and deepfake detection</p>
+        <div class="breadcrumb"><a href="index.html">Home</a><span>/</span>FAQ</div>
+    </section>
+    <section class="section">
+        <div class="container">
+            <div class="faq-list">
+                <div class="faq-item">
+                    <input type="checkbox" id="faq1">
+                    <label for="faq1">What is a deepfake?</label>
+                    <div class="faq-answer">
+                        <p>A deepfake is synthetic media — typically video, audio, or images — that has been generated
+                            or manipulated using artificial intelligence technologies such as deep learning. Deepfakes
+                            can convincingly replace a person's face with another, clone their voice, or create entirely
+                            fictional content that appears real. The term comes from combining "deep learning" with
+                            "fake."</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <input type="checkbox" id="faq2">
+                    <label for="faq2">How does TruthShield detect deepfakes?</label>
+                    <div class="faq-answer">
+                        <p>TruthShield uses a multi-layered AI detection pipeline that includes convolutional neural
+                            networks (CNNs) for visual analysis, recurrent neural networks for temporal analysis, and
+                            audio spectrogram analysis for voice deepfakes. The system examines pixel-level artifacts,
+                            facial landmark inconsistencies, lip-sync accuracy, audio patterns, and metadata to
+                            determine authenticity. Each media file receives a confidence score indicating the
+                            probability that it is genuine or manipulated.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <input type="checkbox" id="faq3">
+                    <label for="faq3">Is my uploaded content private and secure?</label>
+                    <div class="faq-answer">
+                        <p>Yes. TruthShield takes privacy and data security very seriously. All uploaded media is
+                            encrypted during transmission using TLS 1.3 and processed in secure, isolated environments.
+                            Your content is analyzed and then automatically deleted from our servers after 24 hours
+                            unless you explicitly choose to store it. We do not share uploaded content with any third
+                            parties. All privacy practices comply with India's IT Act and emerging data protection
+                            regulations.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <input type="checkbox" id="faq4">
+                    <label for="faq4">What file formats are supported?</label>
+                    <div class="faq-answer">
+                        <p>TruthShield supports a wide range of media formats: <strong>Video:</strong> MP4, AVI, MOV,
+                            MKV, WEBM (up to 500 MB). <strong>Audio:</strong> MP3, WAV, FLAC, AAC, OGG (up to 100 MB).
+                            <strong>Images:</strong> JPG, PNG, WEBP, BMP, TIFF (up to 50 MB). We recommend uploading in
+                            the highest available quality for the most accurate analysis.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <input type="checkbox" id="faq5">
+                    <label for="faq5">How accurate is the detection system?</label>
+                    <div class="faq-answer">
+                        <p>TruthShield achieves an overall accuracy of 99.7% on benchmark datasets including
+                            FaceForensics++, DFDC, and Celeb-DF v2. Our precision rate is 99.2% and recall is 98.8%,
+                            resulting in an F1-score of 99.0%. The model is continuously retrained with new data to
+                            adapt to evolving deepfake techniques.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <input type="checkbox" id="faq6">
+                    <label for="faq6">Can citizens use TruthShield for free?</label>
+                    <div class="faq-answer">
+                        <p>Yes. TruthShield's basic verification service is available free of charge to all Indian
+                            citizens. Users can upload up to 5 media files per day for analysis without creating an
+                            account. Registered users get access to enhanced features including detailed reports,
+                            verification history, and the ability to report suspicious content. Government agencies have
+                            unrestricted access through their official dashboards.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <input type="checkbox" id="faq7">
+                    <label for="faq7">What is the role of blockchain in TruthShield?</label>
+                    <div class="faq-answer">
+                        <p>Blockchain technology ensures that every verification result is permanently and immutably
+                            recorded. When media is analyzed, a SHA-256 hash of both the file and its analysis result is
+                            stored on a distributed ledger. This means results cannot be tampered with after the fact,
+                            and anyone can independently verify the authenticity of a TruthShield verification by
+                            checking the blockchain record.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <input type="checkbox" id="faq8">
+                    <label for="faq8">How can I report fake content?</label>
+                    <div class="faq-answer">
+                        <p>You can report suspicious media through our <a href="report.html">Report Fake Media</a> page.
+                            Simply fill in the details about the content you suspect is fake, provide its source URL or
+                            upload the file directly, and our team will review it. Verified deepfakes are flagged in our
+                            alerts system and relevant authorities are notified.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <input type="checkbox" id="faq9">
+                    <label for="faq9">How long does the analysis take?</label>
+                    <div class="faq-answer">
+                        <p>The average processing time for media analysis is approximately 1.2 seconds for images, 5–15
+                            seconds for short videos (under 2 minutes), and up to 60 seconds for longer videos or
+                            high-resolution content. Audio files typically take 3–8 seconds depending on length.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <input type="checkbox" id="faq10">
+                    <label for="faq10">Is TruthShield aligned with government regulations?</label>
+                    <div class="faq-answer">
+                        <p>Absolutely. TruthShield is developed in alignment with the Government of India's Digital
+                            India initiative, the Information Technology Act (2000), the IT Rules (2021), and upcoming
+                            regulations on AI governance. The platform works closely with CERT-In, NIC, and other
+                            national bodies to ensure compliance with all applicable standards.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section class="cta" style="background:var(--bg);">
+        <div class="container">
+            <h2>Still Have Questions?</h2>
+            <p>Our team is here to help. Reach out through our contact page for any additional queries.</p>
+            <a href="contact.html" class="btn btn-primary">Contact Us</a>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="logo" style="margin-bottom:8px;">
+                        <div class="logo-icon">TS</div>TruthShield
+                    </div>
+                    <p>An AI-powered deepfake detection initiative by the Government of India.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4><a href="about.html">About Us</a><a href="how-it-works.html">How It Works</a><a
+                        href="verify.html">Verify Media</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Platform</h4><a href="gov-dashboard.html">Gov Dashboard</a><a
+                        href="analytics.html">Analytics</a><a href="blockchain.html">Blockchain</a><a
+                        href="ai-model.html">AI Model</a><a href="admin.html">Admin Panel</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4><a href="terms.html">Terms &amp; Conditions</a><a href="privacy.html">Privacy
+                        Policy</a><a href="report.html">Report Fake</a><a href="research.html">Research</a>
+                </div>
+            </div>
+            <div class="footer-bottom">&copy; 2026 TruthShield — Government of India. All rights reserved.</div>
+        </div>
+    </footer>
+  <style>
+    .user-greeting {
+      color: #fff;
+      font-size: .9rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      background: rgba(16,185,129,.2);
+      border-radius: 20px;
+      border: 1px solid rgba(16,185,129,.3);
+    }
+  </style>
+  
+</body>
+</html>

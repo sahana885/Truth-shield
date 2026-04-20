@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="TruthShield Analytics — fake content statistics and state-wise misinformation data.">
+    <title>Analytics — TruthShield</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">TS</div>TruthShield
+            </a>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="nav-toggle-label"><span></span><span></span><span></span></label>
+            <nav class="nav">
+                <a href="index.html">Home</a><a href="about.html">About</a><a href="how-it-works.html">How It
+                    Works</a><a href="verify.html">Verify</a>
+                <div class="dropdown"><span class="dropdown-label">Resources</span>
+                    <div class="dropdown-menu"><a href="repository.html">Repository</a><a
+                            href="alerts.html">Alerts</a><a href="news.html">News</a><a
+                            href="research.html">Research</a><a href="case-studies.html">Case Studies</a></div>
+                </div>
+                <div class="dropdown"><span class="dropdown-label">Platform</span>
+                    <div class="dropdown-menu"><a href="gov-dashboard.html">Gov Dashboard</a><a href="analytics.html"
+                            class="active">Analytics</a><a href="blockchain.html">Blockchain</a><a
+                            href="ai-model.html">AI Model</a><a href="admin.html">Admin</a></div>
+                </div>
+                <a href="contact.html">Contact</a><a href="faq.html">FAQ</a>
+            </nav>
+            <div class="header-auth" id="header-auth"><a href="login.html" class="btn btn-login">Login</a><a href="register.html"
+                    class="btn btn-register">Register</a></div>
+        </div>
+    </header>
+    <section class="page-banner">
+        <h1>Analytics Dashboard</h1>
+        <p>Comprehensive statistics on deepfake detection across India</p>
+        <div class="breadcrumb"><a href="index.html">Home</a><span>/</span>Analytics</div>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Fake Content Statistics</h2>
+            <p class="section-subtitle">Real-time overview of deepfake detection metrics</p>
+            <div class="grid-4">
+                <div class="card" style="text-align:center;">
+                    <div class="card-icon card-icon-blue" style="margin:0 auto 14px;">📊</div>
+                    <h3 style="font-size:2rem; margin-bottom:4px;">2,50,000+</h3>
+                    <p>Total Scans</p>
+                </div>
+                <div class="card" style="text-align:center;">
+                    <div class="card-icon card-icon-red" style="margin:0 auto 14px;">🚨</div>
+                    <h3 style="font-size:2rem; margin-bottom:4px;">15,420</h3>
+                    <p>Deepfakes Detected</p>
+                </div>
+                <div class="card" style="text-align:center;">
+                    <div class="card-icon card-icon-green" style="margin:0 auto 14px;">✅</div>
+                    <h3 style="font-size:2rem; margin-bottom:4px;">2,34,580</h3>
+                    <p>Verified Authentic</p>
+                </div>
+                <div class="card" style="text-align:center;">
+                    <div class="card-icon card-icon-yellow" style="margin:0 auto 14px;">⏳</div>
+                    <h3 style="font-size:2rem; margin-bottom:4px;">1.2s</h3>
+                    <p>Avg Processing Time</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section" style="background:var(--bg);">
+        <div class="container">
+        <h2 class="section-title">Detection by Category</h2>
+        <p class="section-subtitle">Breakdown of fake content by media type and domain</p>
+        <div class="grid-3">
+        <div class="card">
+        <h3>By Media Type</h3>
+                    <div style="margin-top:16px;">
+                        <div style="display:flex; justify-content:space-between; margin-bottom:10px; font-size:.9rem;">
+                            <span>Video Deepfakes</span><span style="font-weight:700; color:var(--alert);">68%</span>
+                        </div>
+                        <div
+                            style="background:var(--bg); border-radius:20px; height:8px; overflow:hidden; margin-bottom:14px;">
+                            <div style="background:var(--alert); width:68%; height:100%; border-radius:20px;"></div>
+                        </div>
+                        <div style="display:flex; justify-content:space-between; margin-bottom:10px; font-size:.9rem;">
+                            <span>Audio Deepfakes</span><span
+                                style="font-weight:700; color:var(--secondary);">22%</span>
+                        </div>
+                        <div
+                            style="background:var(--bg); border-radius:20px; height:8px; overflow:hidden; margin-bottom:14px;">
+                            <div style="background:var(--secondary); width:22%; height:100%; border-radius:20px;"></div>
+                        </div>
+                        <div style="display:flex; justify-content:space-between; margin-bottom:10px; font-size:.9rem;">
+                            <span>Image Manipulation</span><span
+                                style="font-weight:700; color:var(--accent);">10%</span>
+                        </div>
+                        <div style="background:var(--bg); border-radius:20px; height:8px; overflow:hidden;">
+                            <div style="background:var(--accent); width:10%; height:100%; border-radius:20px;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>By Domain</h3>
+                    <div style="margin-top:16px;">
+                        <div style="display:flex; justify-content:space-between; margin-bottom:10px; font-size:.9rem;">
+                            <span>Political</span><span style="font-weight:700; color:var(--alert);">42%</span>
+                        </div>
+                        <div
+                            style="background:var(--bg); border-radius:20px; height:8px; overflow:hidden; margin-bottom:14px;">
+                            <div style="background:var(--alert); width:42%; height:100%; border-radius:20px;"></div>
+                        </div>
+                        <div style="display:flex; justify-content:space-between; margin-bottom:10px; font-size:.9rem;">
+                            <span>Health</span><span style="font-weight:700; color:var(--secondary);">28%</span>
+                        </div>
+                        <div
+                            style="background:var(--bg); border-radius:20px; height:8px; overflow:hidden; margin-bottom:14px;">
+                            <div style="background:var(--secondary); width:28%; height:100%; border-radius:20px;"></div>
+                        </div>
+                        <div style="display:flex; justify-content:space-between; margin-bottom:10px; font-size:.9rem;">
+                            <span>Financial</span><span style="font-weight:700; color:var(--accent);">18%</span>
+                        </div>
+                        <div
+                            style="background:var(--bg); border-radius:20px; height:8px; overflow:hidden; margin-bottom:14px;">
+                            <div style="background:var(--accent); width:18%; height:100%; border-radius:20px;"></div>
+                        </div>
+                        <div style="display:flex; justify-content:space-between; margin-bottom:10px; font-size:.9rem;">
+                            <span>Other</span><span style="font-weight:700; color:var(--text-light);">12%</span>
+                        </div>
+                        <div style="background:var(--bg); border-radius:20px; height:8px; overflow:hidden;">
+                            <div style="background:var(--text-light); width:12%; height:100%; border-radius:20px;">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Monthly Trend</h3>
+                    <div style="margin-top:16px;">
+                        <div style="display:flex; justify-content:space-between; margin-bottom:10px; font-size:.9rem;">
+                            <span>Jan 2026</span><span style="font-weight:700;">2,340</span>
+                        </div>
+                        <div style="display:flex; justify-content:space-between; margin-bottom:10px; font-size:.9rem;">
+                            <span>Dec 2025</span><span style="font-weight:700;">2,180</span>
+                        </div>
+                        <div style="display:flex; justify-content:space-between; margin-bottom:10px; font-size:.9rem;">
+                            <span>Nov 2025</span><span style="font-weight:700;">1,950</span>
+                        </div>
+                        <div style="display:flex; justify-content:space-between; margin-bottom:10px; font-size:.9rem;">
+                            <span>Oct 2025</span><span style="font-weight:700;">1,780</span>
+                        </div>
+                        <div style="display:flex; justify-content:space-between; margin-bottom:10px; font-size:.9rem;">
+                            <span>Sep 2025</span><span style="font-weight:700;">1,620</span>
+                        </div>
+                        <div style="display:flex; justify-content:space-between; font-size:.9rem;">
+                            <span>Aug 2025</span><span style="font-weight:700;">1,490</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">State-wise Misinformation Heatmap</h2>
+            <p class="section-subtitle">Geographic distribution of detected deepfakes across Indian states</p>
+            <div class="heatmap-placeholder">
+                <div>
+                    <p style="font-size:3rem; margin-bottom:14px;">🗺️</p>
+                    <p>State-wise Misinformation Heatmap</p>
+                    <p style="font-weight:400; font-size:.9rem; margin-top:8px; opacity:.7;">Interactive map
+                        visualization will be rendered here</p>
+                </div>
+            </div>
+            <div class="grid-4" style="margin-top:28px;">
+                <div class="card" style="text-align:center; padding:20px;">
+                    <h3 style="font-size:.95rem;">Maharashtra</h3>
+                    <p style="font-size:1.3rem; font-weight:700; color:var(--alert);">3,420</p>
+                </div>
+                <div class="card" style="text-align:center; padding:20px;">
+                    <h3 style="font-size:.95rem;">Uttar Pradesh</h3>
+                    <p style="font-size:1.3rem; font-weight:700; color:var(--alert);">2,810</p>
+                </div>
+                <div class="card" style="text-align:center; padding:20px;">
+                    <h3 style="font-size:.95rem;">Delhi NCR</h3>
+                    <p style="font-size:1.3rem; font-weight:700; color:var(--secondary);">2,150</p>
+                </div>
+                <div class="card" style="text-align:center; padding:20px;">
+                    <h3 style="font-size:.95rem;">Karnataka</h3>
+                    <p style="font-size:1.3rem; font-weight:700; color:var(--secondary);">1,890</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="logo" style="margin-bottom:8px;">
+                        <div class="logo-icon">TS</div>TruthShield
+                    </div>
+                    <p>An AI-powered deepfake detection initiative by the Government of India.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4><a href="about.html">About Us</a><a href="how-it-works.html">How It Works</a><a
+                        href="verify.html">Verify Media</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Platform</h4><a href="gov-dashboard.html">Gov Dashboard</a><a
+                        href="analytics.html">Analytics</a><a href="blockchain.html">Blockchain</a><a
+                        href="ai-model.html">AI Model</a><a href="admin.html">Admin Panel</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4><a href="terms.html">Terms &amp; Conditions</a><a href="privacy.html">Privacy
+                        Policy</a><a href="report.html">Report Fake</a><a href="research.html">Research</a>
+                </div>
+            </div>
+            <div class="footer-bottom">&copy; 2026 TruthShield — Government of India. All rights reserved.</div>
+        </div>
+    </footer>
+  <style>
+    .user-greeting {
+      color: #fff;
+      font-size: .9rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      background: rgba(16,185,129,.2);
+      border-radius: 20px;
+      border: 1px solid rgba(16,185,129,.3);
+    }
+  </style>
+  
+</body>
+</html>

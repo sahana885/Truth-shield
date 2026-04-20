@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TruthShield Alerts — trending fake media and recently verified content.">
+    <title>Alerts — TruthShield</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">TS</div>TruthShield
+            </a>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="nav-toggle-label"><span></span><span></span><span></span></label>
+            <nav class="nav">
+                <a href="index.html">Home</a><a href="about.html">About</a><a href="how-it-works.html">How It
+                    Works</a><a href="verify.html">Verify</a>
+                <div class="dropdown"><span class="dropdown-label">Resources</span>
+                    <div class="dropdown-menu"><a href="repository.html">Repository</a><a href="alerts.html"
+                            class="active">Alerts</a><a href="news.html">News</a><a href="research.html">Research</a><a
+                            href="case-studies.html">Case Studies</a></div>
+                </div>
+                <div class="dropdown"><span class="dropdown-label">Platform</span>
+                    <div class="dropdown-menu"><a href="gov-dashboard.html">Gov Dashboard</a><a
+                            href="analytics.html">Analytics</a><a href="blockchain.html">Blockchain</a><a
+                            href="ai-model.html">AI Model</a><a href="admin.html">Admin</a></div>
+                </div>
+                <a href="contact.html">Contact</a><a href="faq.html">FAQ</a>
+            </nav>
+            <div class="header-auth" id="header-auth"><a href="login.html" class="btn btn-login">Login</a><a href="register.html"
+                    class="btn btn-register">Register</a></div>
+        </div>
+    </header>
+    <section class="page-banner">
+        <h1>Alerts &amp; Trending Fakes</h1>
+        <p>Stay informed about recently detected deepfakes and misinformation</p>
+        <div class="breadcrumb"><a href="index.html">Home</a><span>/</span>Alerts</div>
+    </section>
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Trending Fake Videos</h2>
+            <p class="section-subtitle">Recently detected deepfake content flagged by TruthShield AI</p>
+            <div class="grid-3">
+                <div class="card">
+                    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+                        <span class="badge badge-red">⚠ FAKE</span>
+                        <span style="font-size:.78rem; color:var(--text-light);">2 hours ago</span>
+                    </div>
+                    <h3>Fabricated PM Address on Economic Policy</h3>
+                    <p>AI-generated video impersonating the Prime Minister announcing false economic reforms. Facial
+                        artifacts detected at frame 124–310.</p>
+                    <div style="margin-top:14px; display:flex; gap:8px;">
+                        <span class="badge badge-yellow">Video</span>
+                        <span class="badge badge-blue">Political</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+                        <span class="badge badge-red">⚠ FAKE</span>
+                        <span style="font-size:.78rem; color:var(--text-light);">5 hours ago</span>
+                    </div>
+                    <h3>Synthetic Audio — Health Minister Statement</h3>
+                    <p>Cloned voice audio claiming nationwide lockdown. Audio spectrogram analysis reveals synthetic
+                        generation patterns.</p>
+                    <div style="margin-top:14px; display:flex; gap:8px;">
+                        <span class="badge badge-yellow">Audio</span>
+                        <span class="badge badge-blue">Health</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+                        <span class="badge badge-red">⚠ FAKE</span>
+                        <span style="font-size:.78rem; color:var(--text-light);">12 hours ago</span>
+                    </div>
+                    <h3>Manipulated Defence Briefing Footage</h3>
+                    <p>Edited military briefing video with spliced content. Temporal coherence analysis detected frame
+                        discontinuities.</p>
+                    <div style="margin-top:14px; display:flex; gap:8px;">
+                        <span class="badge badge-yellow">Video</span>
+                        <span class="badge badge-blue">Defence</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section" style="background:var(--bg);">
+        <div class="container">
+            <h2 class="section-title">Recently Verified Content</h2>
+            <p class="section-subtitle">Latest media files that have passed TruthShield authentication</p>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Media Title</th>
+                            <th>Type</th>
+                            <th>Date Verified</th>
+                            <th>Result</th>
+                            <th>Score</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>PM Republic Day Address 2026</td>
+                            <td>Video</td>
+                            <td>26 Jan 2026</td>
+                            <td><span class="badge badge-green">Authentic</span></td>
+                            <td>99.8%</td>
+                        </tr>
+                        <tr>
+                            <td>RBI Governor Press Conference</td>
+                            <td>Video</td>
+                            <td>28 Jan 2026</td>
+                            <td><span class="badge badge-green">Authentic</span></td>
+                            <td>99.4%</td>
+                        </tr>
+                        <tr>
+                            <td>ISRO Mission Update Audio</td>
+                            <td>Audio</td>
+                            <td>01 Feb 2026</td>
+                            <td><span class="badge badge-green">Authentic</span></td>
+                            <td>99.6%</td>
+                        </tr>
+                        <tr>
+                            <td>Election Commission Notice</td>
+                            <td>Image</td>
+                            <td>05 Feb 2026</td>
+                            <td><span class="badge badge-green">Authentic</span></td>
+                            <td>99.9%</td>
+                        </tr>
+                        <tr>
+                            <td>Railway Budget Announcement</td>
+                            <td>Video</td>
+                            <td>10 Feb 2026</td>
+                            <td><span class="badge badge-green">Authentic</span></td>
+                            <td>99.5%</td>
+                        </tr>
+                        <tr>
+                            <td>Suspected Viral Clip — State CM</td>
+                            <td>Video</td>
+                            <td>14 Feb 2026</td>
+                            <td><span class="badge badge-red">Deepfake</span></td>
+                            <td>12.3%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="logo" style="margin-bottom:8px;">
+                        <div class="logo-icon">TS</div>TruthShield
+                    </div>
+                    <p>An AI-powered deepfake detection initiative by the Government of India.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4><a href="about.html">About Us</a><a href="how-it-works.html">How It Works</a><a
+                        href="verify.html">Verify Media</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Platform</h4><a href="gov-dashboard.html">Gov Dashboard</a><a
+                        href="analytics.html">Analytics</a><a href="blockchain.html">Blockchain</a><a
+                        href="ai-model.html">AI Model</a><a href="admin.html">Admin Panel</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4><a href="terms.html">Terms &amp; Conditions</a><a href="privacy.html">Privacy
+                        Policy</a><a href="report.html">Report Fake</a><a href="research.html">Research</a>
+                </div>
+            </div>
+            <div class="footer-bottom">&copy; 2026 TruthShield — Government of India. All rights reserved.</div>
+        </div>
+    </footer>
+  <style>
+    .user-greeting {
+      color: #fff;
+      font-size: .9rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      background: rgba(16,185,129,.2);
+      border-radius: 20px;
+      border: 1px solid rgba(16,185,129,.3);
+    }
+  </style>
+  
+</body>
+
+</html>

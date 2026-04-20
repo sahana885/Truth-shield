@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact TruthShield — get in touch with the deepfake detection team.">
+    <title>Contact — TruthShield</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">TS</div>TruthShield
+            </a>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="nav-toggle-label"><span></span><span></span><span></span></label>
+            <nav class="nav">
+                <a href="index.html">Home</a><a href="about.html">About</a><a href="how-it-works.html">How It
+                    Works</a><a href="verify.html">Verify</a>
+                <div class="dropdown"><span class="dropdown-label">Resources</span>
+                    <div class="dropdown-menu"><a href="repository.html">Repository</a><a
+                            href="alerts.html">Alerts</a><a href="news.html">News</a><a
+                            href="research.html">Research</a><a href="case-studies.html">Case Studies</a></div>
+                </div>
+                <div class="dropdown"><span class="dropdown-label">Platform</span>
+                    <div class="dropdown-menu"><a href="gov-dashboard.html">Gov Dashboard</a><a
+                            href="analytics.html">Analytics</a><a href="blockchain.html">Blockchain</a><a
+                            href="ai-model.html">AI Model</a><a href="admin.html">Admin</a></div>
+                </div>
+                <a href="contact.html" class="active">Contact</a><a href="faq.html">FAQ</a>
+            </nav>
+            <div class="header-auth" id="header-auth"><a href="login.html" class="btn btn-login">Login</a><a href="register.html"
+                    class="btn btn-register">Register</a></div>
+        </div>
+    </header>
+    <section class="page-banner">
+        <h1>Contact Us</h1>
+        <p>Get in touch with the TruthShield team for queries, support, or collaboration</p>
+        <div class="breadcrumb"><a href="index.html">Home</a><span>/</span>Contact</div>
+    </section>
+    <section class="section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="form-card form-wide" style="max-width:100%;">
+                    <h2>Send Us a Message</h2>
+                    <p>We typically respond within 24 business hours.</p>
+                    <form action="contact.html" method="post">
+                        <form action="contact.html" method="post">
+
+<!-- ORIGINAL -->
+<div class="form-group">
+<label>Full Name</label>
+<input type="text" id="contact-name" placeholder="Your full name">
+</div>
+
+<div class="form-group">
+<label>Email Address</label>
+<input type="email" id="contact-email" placeholder="your.email@example.com">
+</div>
+
+<div class="form-group">
+<label>Subject</label>
+<select>
+<option>General Inquiry</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Message</label>
+<textarea></textarea>
+</div>
+
+<hr>
+
+<h3>Advanced Validation</h3>
+
+<!-- 1 -->
+<div class="form-group">
+<label>Age & Phone</label>
+<input id="t1a" placeholder="Age" oninput="t1()">
+<div id="t1ae" class="err"></div>
+
+<input id="t1p" placeholder="Phone" oninput="t1()">
+<div id="t1pe" class="err"></div>
+<button id="t1btn" class="btn btn-primary" style="display:none">Submit</button>
+</div>
+
+<!-- 2 -->
+<div class="form-group">
+<label>Feedback</label>
+<input id="t2n" placeholder="Name" oninput="t2()">
+<div id="t2ne" class="err"></div>
+
+<input id="t2a" placeholder="Address" oninput="t2()">
+<div id="t2ae" class="err"></div>
+
+<textarea id="t2f" oninput="t2()"></textarea>
+<div id="t2fe" class="err"></div>
+
+<button id="t2btn" class="btn btn-primary" disabled>Submit</button>
+</div>
+
+<!-- 3 -->
+<div class="form-group">
+<label>Regex Email</label>
+<input id="t3e">
+<button type="button" class="btn btn-primary" onclick="chk('t3e',/^[^ ]+@[^ ]+\.[a-z]{2,3}$/,'t3er')">Check</button>
+<div id="t3er"></div>
+</div>
+
+<!-- 4 -->
+<div class="form-group">
+<label>Email Checklist</label>
+<input id="t10e" oninput="t10()">
+<ul>
+<li id="t10l">Letter</li>
+<li id="t10n">Number</li>
+<li id="t10a">@</li>
+</ul>
+<button id="t10btn" class="btn btn-primary" disabled>Submit</button>
+</div>
+
+<!-- 5 -->
+<div class="form-group">
+<label>Password</label>
+<input type="password" id="pwin" oninput="pwck()">
+<div id="pwe"></div>
+<button id="pwbtn" class="btn btn-primary" disabled>Submit</button>
+</div>
+
+<!-- 6 -->
+<div class="form-group">
+<label>Selection</label>
+<select id="sbc" onchange="$('sbbtn').disabled=!this.value">
+<option value="">Select</option>
+<option>CSE</option>
+</select>
+<button id="sbbtn" class="btn btn-primary" disabled>Submit</button>
+</div>
+
+<!-- 7 -->
+<div class="form-group">
+<label>Dropdown</label>
+<select id="fdc">
+<option value="">Select</option>
+<option>CSE</option>
+</select>
+<div id="fde" class="err"></div>
+<button type="button" class="btn btn-primary" onclick="fdcSubmit()">Submit</button>
+</div>
+
+<!-- 8 -->
+<div class="form-group">
+<label>Radio</label>
+<input type="radio" name="rb" value="C">C
+<input type="radio" name="rb" value="Java">Java
+<div id="rbe" class="err"></div>
+<button type="button" class="btn btn-primary" onclick="rbs()">Submit</button>
+</div>
+
+<!-- 9 -->
+<div class="form-group">
+<label>File Upload</label>
+<input type="file" multiple onchange="fv(this)">
+<button id="fvbtn" class="btn btn-primary" disabled>Submit</button>
+</div>
+
+<!-- 10 -->
+<div class="form-group">
+<label>Age Range</label>
+<input id="rva" oninput="rvt()">
+<input type="range" id="rvs" min="18" max="60" oninput="rvsl()">
+<span id="rvl">18</span>
+</div>
+
+<!-- 11 -->
+<div class="form-group">
+<label>Date</label>
+<input type="date" id="d1" oninput="dv()">
+<button id="dvbtn" class="btn btn-primary" disabled>Submit</button>
+</div>
+
+<br>
+<button type="submit" class="btn btn-primary">Send Message</button>
+
+</form>
+                        <div class="form-group">
+                            <label for="contact-name">Full Name</label>
+                            <input type="text" id="contact-name" name="name" placeholder="Your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Email Address</label>
+                            <input type="email" id="contact-email" name="email" placeholder="your.email@example.com"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-subject">Subject</label>
+                            <select id="contact-subject" name="subject">
+                                <option>General Inquiry</option>
+                                <option>Technical Support</option>
+                                <option>Government Agency Query</option>
+                                <option>Media &amp; Press</option>
+                                <option>Research Collaboration</option>
+                                <option>Report an Issue</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-msg">Message</label>
+                            <textarea id="contact-msg" name="message" placeholder="Describe your query in detail..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+                <div>
+                    <div class="contact-info-card" style="margin-bottom:24px;">
+                        <h3>Office Address</h3>
+                        <div class="contact-item">
+                            <div class="contact-item-icon">📍</div>
+                            <div class="contact-item-text">
+                                <h4>Headquarters</h4>
+                                <p>TruthShield Division<br>Ministry of Electronics &amp; IT<br>Electronics Niketan, CGO
+                                    Complex<br>Lodhi Road, New Delhi — 110003</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card" style="margin-bottom:24px;">
+                        <h3>Contact Details</h3>
+                        <div class="contact-item">
+                            <div class="contact-item-icon">📧</div>
+                            <div class="contact-item-text">
+                                <h4>Email</h4>
+                                <p>support@truthshield.gov.in</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-item-icon">📞</div>
+                            <div class="contact-item-text">
+                                <h4>Phone</h4>
+                                <p>+91-11-2430-1851 (Mon–Fri, 9:30 AM – 5:30 PM)</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-item-icon">🌐</div>
+                            <div class="contact-item-text">
+                                <h4>Website</h4>
+                                <p>www.truthshield.gov.in</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <h3>Emergency Reporting</h3>
+                        <div class="contact-item">
+                            <div class="contact-item-icon" style="background:#FEE2E2; color:var(--alert);">🚨</div>
+                            <div class="contact-item-text">
+                                <h4>Report Deepfake Emergency</h4>
+                                <p>For urgent deepfake threats, contact our 24/7 emergency line:
+                                    <strong>1800-XXX-XXXX</strong> (Toll Free)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="logo" style="margin-bottom:8px;">
+                        <div class="logo-icon">TS</div>TruthShield
+                    </div>
+                    <p>An AI-powered deepfake detection initiative by the Government of India.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4><a href="about.html">About Us</a><a href="how-it-works.html">How It Works</a><a
+                        href="verify.html">Verify Media</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Platform</h4><a href="gov-dashboard.html">Gov Dashboard</a><a
+                        href="analytics.html">Analytics</a><a href="blockchain.html">Blockchain</a><a
+                        href="ai-model.html">AI Model</a><a href="admin.html">Admin Panel</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4><a href="terms.html">Terms &amp; Conditions</a><a href="privacy.html">Privacy
+                        Policy</a><a href="report.html">Report Fake</a><a href="research.html">Research</a>
+                </div>
+            </div>
+            <div class="footer-bottom">&copy; 2026 TruthShield — Government of India. All rights reserved.</div>
+        </div>
+    </footer>
+  <style>
+    .user-greeting {
+      color: #fff;
+      font-size: .9rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      background: rgba(16,185,129,.2);
+      border-radius: 20px;
+      border: 1px solid rgba(16,185,129,.3);
+    }
+  </style>
+  
+</body>
+
+</html>

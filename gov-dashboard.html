@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="TruthShield Government Dashboard — media upload portal and authenticity certificate generation.">
+    <title>Government Dashboard — TruthShield</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">TS</div>TruthShield
+            </a>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="nav-toggle-label"><span></span><span></span><span></span></label>
+            <nav class="nav">
+                <a href="index.html">Home</a><a href="about.html">About</a><a href="how-it-works.html">How It
+                    Works</a><a href="verify.html">Verify</a>
+                <div class="dropdown"><span class="dropdown-label">Resources</span>
+                    <div class="dropdown-menu"><a href="repository.html">Repository</a><a
+                            href="alerts.html">Alerts</a><a href="news.html">News</a><a
+                            href="research.html">Research</a><a href="case-studies.html">Case Studies</a></div>
+                </div>
+                <div class="dropdown"><span class="dropdown-label">Platform</span>
+                    <div class="dropdown-menu"><a href="gov-dashboard.html" class="active">Gov Dashboard</a><a
+                            href="analytics.html">Analytics</a><a href="blockchain.html">Blockchain</a><a
+                            href="ai-model.html">AI Model</a><a href="admin.html">Admin</a></div>
+                </div>
+                <a href="contact.html">Contact</a><a href="faq.html">FAQ</a>
+            </nav>
+            <div class="header-auth" id="header-auth"><a href="login.html" class="btn btn-login">Login</a><a href="register.html"
+                    class="btn btn-register">Register</a></div>
+        </div>
+    </header>
+    <section class="page-banner">
+        <h1>Government Dashboard</h1>
+        <p>Official media upload portal and authenticity certificate management</p>
+        <div class="breadcrumb"><a href="index.html">Home</a><span>/</span>Gov Dashboard</div>
+    </section>
+    <section class="section">
+        <div class="container">
+            <div class="grid-2">
+                <div>
+                    <div class="form-card form-wide" style="max-width:100%;">
+                        <h2>Media Upload Portal</h2>
+                        <p>Upload official media for verification and certificate generation</p>
+                        <form action="gov-dashboard.html" method="post" enctype="multipart/form-data">
+                            <div class="form-group">
+                                <label for="dept">Department</label>
+                                <select id="dept" name="department">
+                                    <option>Press Information Bureau</option>
+                                    <option>Ministry of Home Affairs</option>
+                                    <option>Ministry of Health and Family Welfare</option>
+                                    <option>Ministry of Defence</option>
+                                    <option>Ministry of Finance</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="gov-title">Media Title</label>
+                                <input type="text" id="gov-title" name="title" placeholder="Official title of the media"
+                                    required>
+                            </div>
+                            <div class="form-group">
+                                <label for="gov-file">Select Media File</label>
+                                <input type="file" id="gov-file" name="media_file" accept="video/*,audio/*,image/*"
+                                    required>
+                            </div>
+                            <div class="form-group">
+                                <label for="gov-desc">Description</label>
+                                <textarea id="gov-desc" name="description"
+                                    placeholder="Describe the media content and its purpose..."></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="classification">Classification Level</label>
+                                <select id="classification" name="classification">
+                                    <option>Public</option>
+                                    <option>Internal</option>
+                                    <option>Confidential</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Upload &amp; Generate Certificate</button>
+                        </form>
+                    </div>
+                </div>
+                <div>
+                    <h2 style="color:var(--primary); margin-bottom:20px;">Authenticity Certificate Preview</h2>
+                    <div class="certificate-preview">
+                        <div class="cert-logo">🛡️</div>
+                        <h2>Certificate of Authenticity</h2>
+                        <h3>TruthShield — Government of India</h3>
+                        <div class="cert-line"></div>
+                        <p><strong>Media Title:</strong> [Pending Upload]</p>
+                        <p><strong>Department:</strong> —</p>
+                        <p><strong>Verification Date:</strong> —</p>
+                        <p><strong>AI Confidence Score:</strong> —</p>
+                        <p><strong>Blockchain Hash:</strong> —</p>
+                        <div class="cert-line"></div>
+                        <p style="font-size:.8rem; opacity:.6;">This certificate is digitally signed and verified by
+                            TruthShield AI.</p>
+                    </div>
+                    <div style="text-align:center; margin-top:20px;">
+                        <a href="#" class="btn btn-outline btn-sm">Download Certificate (PDF)</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="logo" style="margin-bottom:8px;">
+                        <div class="logo-icon">TS</div>TruthShield
+                    </div>
+                    <p>An AI-powered deepfake detection initiative by the Government of India.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4><a href="about.html">About Us</a><a href="how-it-works.html">How It Works</a><a
+                        href="verify.html">Verify Media</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Platform</h4><a href="gov-dashboard.html">Gov Dashboard</a><a
+                        href="analytics.html">Analytics</a><a href="blockchain.html">Blockchain</a><a
+                        href="ai-model.html">AI Model</a><a href="admin.html">Admin Panel</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4><a href="terms.html">Terms &amp; Conditions</a><a href="privacy.html">Privacy
+                        Policy</a><a href="report.html">Report Fake</a><a href="research.html">Research</a>
+                </div>
+            </div>
+            <div class="footer-bottom">&copy; 2026 TruthShield — Government of India. All rights reserved.</div>
+        </div>
+    </footer>
+  <style>
+    .user-greeting {
+      color: #fff;
+      font-size: .9rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      background: rgba(16,185,129,.2);
+      border-radius: 20px;
+      border: 1px solid rgba(16,185,129,.3);
+    }
+  </style>
+  
+</body>
+</html>

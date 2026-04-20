@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Report fake media to TruthShield for investigation.">
+    <title>Report Fake Media — TruthShield</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">TS</div>TruthShield
+            </a>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="nav-toggle-label"><span></span><span></span><span></span></label>
+            <nav class="nav">
+                <a href="index.html">Home</a><a href="about.html">About</a><a href="how-it-works.html">How It
+                    Works</a><a href="verify.html">Verify</a>
+                <div class="dropdown"><span class="dropdown-label">Resources</span>
+                    <div class="dropdown-menu"><a href="repository.html">Repository</a><a
+                            href="alerts.html">Alerts</a><a href="news.html">News</a><a
+                            href="research.html">Research</a><a href="case-studies.html">Case Studies</a></div>
+                </div>
+                <div class="dropdown"><span class="dropdown-label">Platform</span>
+                    <div class="dropdown-menu"><a href="gov-dashboard.html">Gov Dashboard</a><a
+                            href="analytics.html">Analytics</a><a href="blockchain.html">Blockchain</a><a
+                            href="ai-model.html">AI Model</a><a href="admin.html">Admin</a></div>
+                </div>
+                <a href="contact.html">Contact</a><a href="faq.html">FAQ</a>
+            </nav>
+            <div class="header-auth" id="header-auth"><a href="login.html" class="btn btn-login">Login</a><a href="register.html"
+                    class="btn btn-register">Register</a></div>
+        </div>
+    </header>
+    <section class="page-banner">
+        <h1>Report Fake Media</h1>
+        <p>Help combat misinformation — report suspicious content for AI analysis</p>
+        <div class="breadcrumb"><a href="index.html">Home</a><span>/</span>Report</div>
+    </section>
+    <section class="section">
+        <div class="container">
+            <div class="grid-2">
+                <div class="form-card form-wide" style="max-width:100%;">
+                    <h2>Citizen Report Form</h2>
+                    <p>Provide details about the suspected fake media for our team to investigate.</p>
+                    <form action="report.html" method="post" enctype="multipart/form-data">
+                        <div class="form-group">
+                            <label for="reporter-name">Your Name (Optional)</label>
+                            <input type="text" id="reporter-name" name="name"
+                                placeholder="Your name (optional for anonymous reporting)">
+                        </div>
+                        <div class="form-group">
+                            <label for="reporter-email">Email Address</label>
+                            <input type="email" id="reporter-email" name="email" placeholder="your.email@example.com"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label for="report-type">Type of Fake Media</label>
+                            <select id="report-type" name="type">
+                                <option>Deepfake Video</option>
+                                <option>Cloned Voice Audio</option>
+                                <option>Manipulated Image</option>
+                                <option>Fake News Article</option>
+                                <option>Impersonation</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="report-url">Source URL (if available)</label>
+                            <input type="url" id="report-url" name="url"
+                                placeholder="https://example.com/suspicious-content">
+                        </div>
+                        <div class="form-group">
+                            <label for="report-platform">Platform Where Found</label>
+                            <select id="report-platform" name="platform">
+                                <option>WhatsApp</option>
+                                <option>YouTube</option>
+                                <option>Twitter / X</option>
+                                <option>Facebook</option>
+                                <option>Instagram</option>
+                                <option>Telegram</option>
+                                <option>News Website</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="report-file">Upload Suspected File (Optional)</label>
+                            <input type="file" id="report-file" name="file" accept="video/*,audio/*,image/*">
+                        </div>
+                        <div class="form-group">
+                            <label for="report-desc">Description</label>
+                            <textarea id="report-desc" name="description"
+                                placeholder="Describe what you believe is fake and why..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-alert">Submit Report</button>
+                    </form>
+                </div>
+                <div>
+                    <div class="card" style="margin-bottom:24px;">
+                        <div class="card-icon card-icon-blue">ℹ️</div>
+                        <h3>How Reporting Works</h3>
+                        <p>When you submit a report, our AI engine immediately begins analyzing the content. Reports are
+                            prioritized based on potential impact and virality. You will receive an update at your
+                            provided email within 24 hours.</p>
+                    </div>
+                    <div class="card" style="margin-bottom:24px;">
+                        <div class="card-icon card-icon-green">🛡️</div>
+                        <h3>Your Privacy is Protected</h3>
+                        <p>Anonymous reporting is supported. Your personal information is encrypted and never shared
+                            publicly. Reporter identities are kept confidential in accordance with India's data
+                            protection laws.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon card-icon-red">🚨</div>
+                        <h3>For Urgent Threats</h3>
+                        <p>If the fake content poses an immediate threat to public safety, national security, or
+                            individual harm, please contact our emergency hotline: <strong>1800-XXX-XXXX</strong> (24/7
+                            Toll Free).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="logo" style="margin-bottom:8px;">
+                        <div class="logo-icon">TS</div>TruthShield
+                    </div>
+                    <p>An AI-powered deepfake detection initiative by the Government of India.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4><a href="about.html">About Us</a><a href="how-it-works.html">How It Works</a><a
+                        href="verify.html">Verify Media</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Platform</h4><a href="gov-dashboard.html">Gov Dashboard</a><a
+                        href="analytics.html">Analytics</a><a href="blockchain.html">Blockchain</a><a
+                        href="ai-model.html">AI Model</a><a href="admin.html">Admin Panel</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4><a href="terms.html">Terms &amp; Conditions</a><a href="privacy.html">Privacy
+                        Policy</a><a href="report.html">Report Fake</a><a href="research.html">Research</a>
+                </div>
+            </div>
+            <div class="footer-bottom">&copy; 2026 TruthShield — Government of India. All rights reserved.</div>
+        </div>
+    </footer>
+  <style>
+    .user-greeting {
+      color: #fff;
+      font-size: .9rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      background: rgba(16,185,129,.2);
+      border-radius: 20px;
+      border: 1px solid rgba(16,185,129,.3);
+    }
+  </style>
+  
+</body>
+</html>

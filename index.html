@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TruthShield — Government AI-Powered Deepfake Detection Platform. Protecting truth in the digital age.">
+  <title>TruthShield — AI Deepfake Detection</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">TS</div>
+        TruthShield
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label">
+        <span></span><span></span><span></span>
+      </label>
+      <nav class="nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="verify.html">Verify</a>
+        <div class="dropdown">
+          <span class="dropdown-label">Resources</span>
+          <div class="dropdown-menu">
+            <a href="repository.html">Repository</a>
+            <a href="alerts.html">Alerts</a>
+            <a href="news.html">News</a>
+            <a href="research.html">Research</a>
+            <a href="case-studies.html">Case Studies</a>
+          </div>
+        </div>
+        <div class="dropdown">
+          <span class="dropdown-label">Platform</span>
+          <div class="dropdown-menu">
+            <a href="gov-dashboard.html">Gov Dashboard</a>
+            <a href="analytics.html">Analytics</a>
+            <a href="blockchain.html">Blockchain</a>
+            <a href="ai-model.html">AI Model</a>
+            <a href="admin.html">Admin</a>
+          </div>
+        </div>
+        <a href="contact.html">Contact</a>
+        <a href="faq.html">FAQ</a>
+      </nav>
+
+      <div class="header-auth" id="header-auth">
+        <a href="login.html" class="btn btn-login">Login</a>
+        <a href="register.html" class="btn btn-register">Register</a>
+      </div>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="slider-track">
+      <div class="slide">
+        <div class="slide-bg" style="background-image: url('images/hero-slide1.png'); background-size: cover; background-position: center; opacity: 0.35;"></div>
+        <div class="slide-content">
+          <h1>Defending Truth with AI-Powered Detection</h1>
+          <p>TruthShield is a government-grade deepfake detection platform designed to protect citizens from disinformation and AI-generated fake media.</p>
+          <a href="verify.html" class="btn btn-primary">Verify Media Now</a>
+        </div>
+      </div>
+      <div class="slide">
+        <div class="slide-bg" style="background-image: url('images/hero-slide2.png'); background-size: cover; background-position: center; opacity: 0.35;"></div>
+        <div class="slide-content">
+          <h1>Blockchain-Secured Verification</h1>
+          <p>Every verification is stored securely using blockchain technology, ensuring tamper-proof records and transparent governance.</p>
+          <a href="blockchain.html" class="btn btn-primary">Explore Blockchain</a>
+        </div>
+      </div>
+      <div class="slide">
+        <div class="slide-bg" style="background-image: url('images/hero-slide3.png'); background-size: cover; background-position: center; opacity: 0.35;"></div>
+        <div class="slide-content">
+          <h1>Government-Integrated AI Security</h1>
+          <p>Seamlessly integrated with government agencies to authenticate official communications and combat misinformation nationwide.</p>
+          <a href="gov-dashboard.html" class="btn btn-primary">View Dashboard</a>
+        </div>
+      </div>
+    </div>
+    <div class="slider-dots">
+      <span></span><span></span><span></span>
+    </div>
+  </section>
+  <section id="welcome-banner" class="section" style="background: var(--bg); padding: 40px 0; display: none;">
+    <div class="container">
+      <div class="welcome-banner" style="background: linear-gradient(135deg, #D1FAE5 0%, #DBEAFE 100%); border-radius: var(--radius); padding: 32px 40px; border: 1px solid var(--border);">
+        <h2 style="color: var(--primary); font-size: 1.5rem;">Welcome back, <span id="welcome-name"></span>! 👋</h2>
+        <p style="color: var(--text-light); margin-top: 8px;">You are logged in to TruthShield. Explore the platform or start verifying media.</p>
+        <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
+          <a href="verify.html" class="btn btn-primary">Verify Media</a>
+          <a href="report.html" class="btn btn-outline">Report Fake</a>
+          <a href="analytics.html" class="btn btn-secondary">View Analytics</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="overview-grid">
+        <div class="overview-text">
+          <h2>About the TruthShield Project</h2>
+          <p>TruthShield is an initiative by the Government of India to leverage cutting-edge artificial intelligence for detecting deepfake videos, manipulated audio, and synthetic media. The platform empowers both government agencies and citizens to verify the authenticity of digital content in real-time.</p>
+          <p>Built upon convolutional neural networks and audio spectrogram analysis, TruthShield delivers enterprise-grade accuracy with a user-friendly interface accessible to everyone.</p>
+          <a href="about.html" class="btn btn-secondary">Learn More</a>
+        </div>
+        <div class="overview-image" style="overflow: hidden; padding: 0;">
+          <img src="images/hero-overview.png" alt="TruthShield AI Security" style="width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius);">
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section" style="background: var(--bg);">
+    <div class="container">
+      <h2 class="section-title">Live Verification Demo</h2>
+      <p class="section-subtitle">Experience the power of AI-driven deepfake detection in action</p>
+      <div class="demo-section">
+        <div class="demo-grid">
+          <div class="demo-upload">
+              <div class="demo-upload-icon">📤</div>
+            <h3>Upload Your Media</h3>
+            <p style="color: var(--text-light); margin: 12px 0 20px;">Drag and drop a video or audio file for instant verification</p>
+            <a href="verify.html" class="btn btn-primary">Upload &amp; Verify</a>
+          </div>
+          <div class="demo-result">
+            <div class="score-circle">
+              <span class="score-value">94%</span>
+              <span class="score-label">Authentic</span>
+            </div>
+            <h3 style="text-align:center; color:var(--primary);">Sample Analysis Result</h3>
+            <p style="text-align:center; color:var(--text-light); font-size:.9rem; margin-top:8px;">AI confidence score indicates this media is genuine with high probability.</p>
+            <div style="margin-top:20px; text-align:center;">
+              <a href="verify.html" class="btn btn-outline btn-sm">View Full Report</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="stats">
+    <div class="container">
+      <div class="grid-4">
+        <div class="stat-item">
+          <span class="stat-number">2,50,000+</span>
+          <span class="stat-label">Media Files Verified</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">15,000+</span>
+          <span class="stat-label">Deepfakes Detected</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">500+</span>
+          <span class="stat-label">Government Agencies</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">99.7%</span>
+          <span class="stat-label">Detection Accuracy</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section gov-section">
+    <div class="container">
+      <h2 class="section-title" style="color:#fff;">Government Integration</h2>
+      <p class="section-subtitle" style="color:rgba(255,255,255,.7);">Seamlessly connected with key government bodies across India</p>
+      <div class="gov-grid">
+        <div class="gov-card">
+          <div class="gov-card-icon">🏛️</div>
+          <h3>Press Information Bureau</h3>
+          <p>Authenticate official press releases and government communications in real-time.</p>
+        </div>
+        <div class="gov-card">
+          <div class="gov-card-icon">🔒</div>
+          <h3>Ministry of Home Affairs</h3>
+          <p>Secure verification of sensitive communications and national security briefings.</p>
+        </div>
+        <div class="gov-card">
+          <div class="gov-card-icon">🏥</div>
+          <h3>Ministry of Health</h3>
+          <p>Combat health misinformation by verifying medical advisories and public health announcements.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="cta">
+    <div class="container">
+      <h2>Join the Fight Against Misinformation</h2>
+      <p>Report suspicious content, verify media authenticity, and help build a safer digital India.</p>
+      <a href="report.html" class="btn btn-primary">Report Fake Media</a>
+      <a href="verify.html" class="btn btn-outline" style="margin-left:12px;">Verify Now</a>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <div class="logo" style="margin-bottom:8px;">
+            <div class="logo-icon">TS</div>
+            TruthShield
+          </div>
+          <p>An AI-powered deepfake detection initiative by the Government of India, dedicated to safeguarding truth and transparency in the digital age.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <a href="about.html">About Us</a>
+          <a href="how-it-works.html">How It Works</a>
+          <a href="verify.html">Verify Media</a>
+          <a href="faq.html">FAQ</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-links">
+          <h4>Platform</h4>
+          <a href="gov-dashboard.html">Gov Dashboard</a>
+          <a href="analytics.html">Analytics</a>
+          <a href="blockchain.html">Blockchain</a>
+          <a href="ai-model.html">AI Model</a>
+          <a href="admin.html">Admin Panel</a>
+        </div>
+        <div class="footer-links">
+          <h4>Legal</h4>
+          <a href="terms.html">Terms &amp; Conditions</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="report.html">Report Fake</a>
+          <a href="research.html">Research</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+ &copy; 2026 TruthShield — Government of India. All rights reserved.
+      </div>
+    </div>
+  </footer>
+  <style>
+    .user-greeting {
+      color: #fff;
+      font-size: .9rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      background: rgba(16,185,129,.2);
+      border-radius: 20px;
+      border: 1px solid rgba(16,185,129,.3);
+    }
+  </style>
+  
+</body>
+</html>

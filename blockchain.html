@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="TruthShield Blockchain — view stored verification hashes and transaction history.">
+    <title>Blockchain — TruthShield</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">TS</div>TruthShield
+            </a>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="nav-toggle-label"><span></span><span></span><span></span></label>
+            <nav class="nav">
+                <a href="index.html">Home</a><a href="about.html">About</a><a href="how-it-works.html">How It
+                    Works</a><a href="verify.html">Verify</a>
+                <div class="dropdown"><span class="dropdown-label">Resources</span>
+                    <div class="dropdown-menu"><a href="repository.html">Repository</a><a
+                            href="alerts.html">Alerts</a><a href="news.html">News</a><a
+                            href="research.html">Research</a><a href="case-studies.html">Case Studies</a></div>
+                </div>
+                <div class="dropdown"><span class="dropdown-label">Platform</span>
+                    <div class="dropdown-menu"><a href="gov-dashboard.html">Gov Dashboard</a><a
+                            href="analytics.html">Analytics</a><a href="blockchain.html" class="active">Blockchain</a><a
+                            href="ai-model.html">AI Model</a><a href="admin.html">Admin</a></div>
+                </div>
+                <a href="contact.html">Contact</a><a href="faq.html">FAQ</a>
+            </nav>
+            <div class="header-auth" id="header-auth"><a href="login.html" class="btn btn-login">Login</a><a href="register.html"
+                    class="btn btn-register">Register</a></div>
+        </div>
+    </header>
+
+    <section class="page-banner">
+        <h1>Blockchain Verification Ledger</h1>
+        <p>Immutable records of all TruthShield media verifications</p>
+        <div class="breadcrumb"><a href="index.html">Home</a><span>/</span>Blockchain</div>
+    </section>
+    <section class="section">
+        <div class="container">
+            <div class="grid-3" style="margin-bottom:48px;">
+                <div class="card" style="text-align:center;">
+                    <div class="card-icon card-icon-blue" style="margin:0 auto 14px;">🔗</div>
+                    <h3 style="font-size:1.8rem; margin-bottom:4px;">2,50,000</h3>
+                    <p>Total Hashes Stored</p>
+                </div>
+                <div class="card" style="text-align:center;">
+                    <div class="card-icon card-icon-green" style="margin:0 auto 14px;">🧱</div>
+                    <h3 style="font-size:1.8rem; margin-bottom:4px;">48,230</h3>
+                    <p>Blocks Confirmed</p>
+                </div>
+                <div class="card" style="text-align:center;">
+                    <div class="card-icon card-icon-purple" style="margin:0 auto 14px;">🌐</div>
+                    <h3 style="font-size:1.8rem; margin-bottom:4px;">12</h3>
+                    <p>Network Nodes Active</p>
+                </div>
+            </div>
+            <h2 class="section-title">Stored Verification Hashes</h2>
+            <p class="section-subtitle">Each entry represents a unique media verification record on the blockchain</p>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Hash ID</th>
+                            <th>Media Title</th>
+                            <th>Type</th>
+                            <th>Timestamp</th>
+                            <th>Result</th>
+                            <th>Block #</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="font-family:monospace; font-size:.82rem;">0xA3F8D2...E7B1</td>
+                            <td>PM Republic Day Address</td>
+                            <td>Video</td>
+                            <td>2026-01-26 10:00:15</td>
+                            <td><span class="badge badge-green">Authentic</span></td>
+                            <td>#48,229</td>
+                        </tr>
+                        <tr>
+                            <td style="font-family:monospace; font-size:.82rem;">0xB7C1E4...9F3A</td>
+                            <td>Union Budget Press Brief</td>
+                            <td>Video</td>
+                            <td>2026-02-01 14:30:42</td>
+                            <td><span class="badge badge-green">Authentic</span></td>
+                            <td>#48,228</td>
+                        </tr>
+                        <tr>
+                            <td style="font-family:monospace; font-size:.82rem;">0xC2D5B7...1A8E</td>
+                            <td>Health Advisory — Flu</td>
+                            <td>Audio</td>
+                            <td>2026-01-05 09:15:33</td>
+                            <td><span class="badge badge-green">Authentic</span></td>
+                            <td>#48,227</td>
+                        </tr>
+                        <tr>
+                            <td style="font-family:monospace; font-size:.82rem;">0xE5F3A1...4D6C</td>
+                            <td>Suspected Viral Clip</td>
+                            <td>Video</td>
+                            <td>2026-02-14 22:45:18</td>
+                            <td><span class="badge badge-red">Deepfake</span></td>
+                            <td>#48,226</td>
+                        </tr>
+                        <tr>
+                            <td style="font-family:monospace; font-size:.82rem;">0xF8A9C3...6B2D</td>
+                            <td>Cyber Crime Guidelines</td>
+                            <td>Image</td>
+                            <td>2026-01-22 11:20:55</td>
+                            <td><span class="badge badge-green">Authentic</span></td>
+                            <td>#48,225</td>
+                        </tr>
+                        <tr>
+                            <td style="font-family:monospace; font-size:.82rem;">0xD1E7F6...3C9A</td>
+                            <td>Digital India 2.0 Launch</td>
+                            <td>Video</td>
+                            <td>2026-02-10 16:05:27</td>
+                            <td><span class="badge badge-green">Authentic</span></td>
+                            <td>#48,224</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+    <section class="section" style="background:var(--bg);">
+        <div class="container">
+            <h2 class="section-title">Transaction History</h2>
+            <p class="section-subtitle">Recent blockchain transactions on the TruthShield ledger</p>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Transaction ID</th>
+                            <th>From</th>
+                            <th>Action</th>
+                            <th>Gas Fee</th>
+                            <th>Timestamp</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="font-family:monospace; font-size:.82rem;">TXN-0001-A3F8</td>
+                            <td>PIB Node</td>
+                            <td>STORE_HASH</td>
+                            <td>0.0012 ETH</td>
+                            <td>2026-02-18 14:00:00</td>
+                            <td><span class="badge badge-green">Confirmed</span></td>
+                        </tr>
+                        <tr>
+                            <td style="font-family:monospace; font-size:.82rem;">TXN-0002-B7C1</td>
+                            <td>MHA Node</td>
+                            <td>STORE_HASH</td>
+                            <td>0.0011 ETH</td>
+                            <td>2026-02-18 13:45:22</td>
+                            <td><span class="badge badge-green">Confirmed</span></td>
+                        </tr>
+                        <tr>
+                            <td style="font-family:monospace; font-size:.82rem;">TXN-0003-C2D5</td>
+                            <td>MoHFW Node</td>
+                            <td>STORE_HASH</td>
+                            <td>0.0013 ETH</td>
+                            <td>2026-02-18 12:30:15</td>
+                            <td><span class="badge badge-green">Confirmed</span></td>
+                        </tr>
+                        <tr>
+                            <td style="font-family:monospace; font-size:.82rem;">TXN-0004-E5F3</td>
+                            <td>Citizen Upload</td>
+                            <td>VERIFY_MEDIA</td>
+                            <td>0.0010 ETH</td>
+                            <td>2026-02-18 11:15:08</td>
+                            <td><span class="badge badge-green">Confirmed</span></td>
+                        </tr>
+                        <tr>
+                            <td style="font-family:monospace; font-size:.82rem;">TXN-0005-F8A9</td>
+                            <td>Admin Node</td>
+                            <td>FLAG_DEEPFAKE</td>
+                            <td>0.0015 ETH</td>
+                            <td>2026-02-18 10:00:33</td>
+                            <td><span class="badge badge-yellow">Pending</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="logo" style="margin-bottom:8px;">
+                        <div class="logo-icon">TS</div>TruthShield
+                    </div>
+                    <p>An AI-powered deepfake detection initiative by the Government of India.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4><a href="about.html">About Us</a><a href="how-it-works.html">How It Works</a><a
+                        href="verify.html">Verify Media</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Platform</h4><a href="gov-dashboard.html">Gov Dashboard</a><a
+                        href="analytics.html">Analytics</a><a href="blockchain.html">Blockchain</a><a
+                        href="ai-model.html">AI Model</a><a href="admin.html">Admin Panel</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4><a href="terms.html">Terms &amp; Conditions</a><a href="privacy.html">Privacy
+                        Policy</a><a href="report.html">Report Fake</a><a href="research.html">Research</a>
+                </div>
+            </div>
+            <div class="footer-bottom">&copy; 2026 TruthShield — Government of India. All rights reserved.</div>
+        </div>
+    </footer>
+  <style>
+    .user-greeting {
+      color: #fff;
+      font-size: .9rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      background: rgba(16,185,129,.2);
+      border-radius: 20px;
+      border: 1px solid rgba(16,185,129,.3);
+    }
+  </style>
+  
+</body>
+
+</html>
